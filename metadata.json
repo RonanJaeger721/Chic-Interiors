@@ -1,0 +1,6 @@
+{
+  "name": "Chic Interiors",
+  "description": "Luxury Curtains, Blinds, Wallpapers, Motorised Systems & Interior Styling for Chic Interiors Zimbabwe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
